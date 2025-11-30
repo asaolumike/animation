@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.flex-container img {
+   height: 250px;
+   width: 1280px;
+   position: static;
+}
+.flex-container2 img {
+    margin-top: -500px;
+    width: 1280px;
+}
+.walking img{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 60px;
+    animation: walking 10s linear 0s infinite;
+}
+@keyframes walking {
+    0% {
+    transform: translate(1400px);
+}
+100% {
+    transform: translate(-800px);
+    
+}
+}
+
+.walking2 img{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 60px;
+    animation: walking2 10s linear 0s infinite  ;
+}
+
+@keyframes walking2 {
+    0% {
+    transform: translate(-600px);
+}
+100% {
+    transform: translate(1200px);
+}
+    
+}
+.plane img{
+    width: 384px;
+    height: 131px;
+     margin-bottom: 200px;
+      animation: plane 2.5s linear 0s infinite ;
+      /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+}
+@keyframes plane {
+    0% {
+    transform: translate(1500px);
+}
+
+100% {
+    transform: translate(-400px);
+}
+}
+.helicopter img{
+    height: 204px;
+    width: 200px;
+    margin-bottom: 150px;
+    animation: plane 4.5s linear 0s infinite ;
+}
+.car img{
+     margin-top: -150px;
+     margin-bottom: -20px;
+     animation: car 4s linear 0s infinite ;
+}
+
+.bike{
+    margin-top: -150px;
+    margin-left: 200px;
+    animation: car 4.5s linear 0s infinite ;
+}
+@keyframes car {
+    0% {
+    transform: translate(1500px);
+}
+
+100% {
+    transform: translate(-400px);
+}
+}
+.flex-container3 {
+    margin-top: -40px;
+    position: static;
+}
+.greenline{
+    width: 1280px;
+    height: 10px;
+    background-color: #58F758;
+}
+.flex-container3 img {
+   height: 150px;
+   width: 1280px;
+}
+.brownline {
+   width: 1280px;
+   height: 70px;
+   background-color: #313030;
+   margin-top: -10px;
+   margin-top: -25px;
+}
+.brownline img {
+    width:150px;
+    height: 200px;
+    margin-top: -150px;
+    margin-left: 200px;
+    padding-right: 200px;
+}
+.poles img {
+    margin-top: -400px;
+    width: 100px;
+    height: 100px;
+    padding: 50px;
+}
+.truck img{
+   margin-top: -500px;
+   width: 100px;
+   height: 100px;
+   margin-bottom: 70px;
+    animation: car 4.5s linear 0s infinite ;
+   
+}
+.sportcar img{
+    height: 50px;
+    width: 150px;
+     margin-top: -500px;
+     margin-bottom: 100px;
+    animation: walking2 4.5s linear 0s infinite ;
+}
+.taxi img {
+    width: 100px;
+    height: 100px;
+    margin-top: -150px;
+    margin-bottom: 20px;
+    padding-right: 30px;
+    animation: walking2 6s linear 0s infinite ;
+
+}
+.bicycle img{
+     width: 100px;
+    height: 100px;
+    margin-top: -150px;
+    margin-bottom: 60px;
+    margin-left: 200px;
+    animation: walking2 10s linear 0s infinite ;
+}
